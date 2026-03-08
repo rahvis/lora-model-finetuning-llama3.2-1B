@@ -1,0 +1,6 @@
+gradio
+transformers
+torch
+accelerate
+safetensors
+sentencepiece

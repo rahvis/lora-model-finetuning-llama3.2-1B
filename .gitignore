@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+mlflow.db
+mlruns/
+.pytest_cache/
+.cache/
+artifacts/**/fused_model/model.safetensors
+data/training_data_src.jsonl

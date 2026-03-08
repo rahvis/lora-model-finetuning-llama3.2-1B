@@ -1,0 +1,12 @@
+mlx-lm[train]
+mlflow
+psycopg[binary]
+huggingface_hub
+transformers
+tokenizers
+datasets
+evaluate
+matplotlib
+python-dotenv
+PyYAML
+tqdm
